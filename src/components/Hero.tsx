@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function Hero() {
   return (
     <section className="min-h-screen flex items-center pt-20 pb-16 px-6">
@@ -34,19 +36,18 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Photo placeholder */}
+        {/* Photo */}
         <div className="animate-fade-up animate-delay-2 flex justify-center md:justify-end">
           <div className="relative">
             <div className="w-72 h-72 md:w-96 md:h-96 rounded-full bg-burnt-orange/10 border-2 border-burnt-orange/20 flex items-center justify-center overflow-hidden">
-              {/* Replace this div with an <Image> once photo is provided */}
-              <div className="text-center p-8">
-                <div className="w-32 h-32 mx-auto mb-4 rounded-full bg-burnt-orange/20 flex items-center justify-center">
-                  <span className="text-5xl font-[family-name:var(--font-heading)] text-burnt-orange font-bold">
-                    VA
-                  </span>
-                </div>
-                <p className="text-sm text-warm-gray">Photo placeholder</p>
-              </div>
+              <Image
+                src="/images/victoria-portrait.jpeg"
+                alt="Victoria Abioye"
+                width={384}
+                height={384}
+                className="object-cover object-top w-full h-full"
+                priority
+              />
             </div>
             {/* Decorative elements */}
             <div className="absolute -top-4 -right-4 w-20 h-20 border-2 border-burnt-orange/30 rounded-full" />
